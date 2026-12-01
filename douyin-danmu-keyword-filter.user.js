@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         抖音弹幕关键词屏蔽
 // @namespace    local.douyin.danmu-keyword-filter
-// @version      1.2.1
-// @homepageURL  https://github.com/liuye1374/douyin-danmu-keyword-filter
-// @updateURL    https://raw.githubusercontent.com/liuye1374/douyin-danmu-keyword-filter/main/douyin-danmu-keyword-filter.user.js
-// @downloadURL  https://raw.githubusercontent.com/liuye1374/douyin-danmu-keyword-filter/main/douyin-danmu-keyword-filter.user.js
+// @version      1.2.2
+// @homepageURL  https://github.com/l1374l/douyin-danmu-keyword-filter
+// @updateURL    https://raw.githubusercontent.com/l1374l/douyin-danmu-keyword-filter/main/douyin-danmu-keyword-filter.user.js
+// @downloadURL  https://raw.githubusercontent.com/l1374l/douyin-danmu-keyword-filter/main/douyin-danmu-keyword-filter.user.js
 // @description  按关键词、整条内容或重复内容隐藏抖音网页版视频中的弹幕。
 // @match        https://www.douyin.com/*
 // @match        https://douyin.com/*
